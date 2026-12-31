@@ -1,5 +1,8 @@
 # Low Stock Alert
 
+[Open interactive browser demo](https://shivendrashekharsingh.github.io/sap-low-stock-alert/) · [Source repository](https://github.com/shivendrashekharsingh/sap-low-stock-alert)
+
+
 An SAP portfolio reference for the following business rule. A stock alert is due when on-hand quantity is strictly below the reorder point.
 
 ## Scope
