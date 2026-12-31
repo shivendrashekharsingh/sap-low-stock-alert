@@ -1,0 +1,13 @@
+@EndUserText.label : 'Portfolio Low Stock Alert'
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zstock_hdr {
+  key client : abap.clnt not null;
+  key id : abap.raw(16) not null;
+  material : abap.char(18);
+  on_hand : abap.int4;
+  reorder_point : abap.int4;
+  status : abap.char(1);
+  changed_at : abap.dec(21,7);
+}

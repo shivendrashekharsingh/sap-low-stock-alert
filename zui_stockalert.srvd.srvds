@@ -1,0 +1,4 @@
+@EndUserText.label: 'Low Stock Alert service'
+define service ZUI_StockAlert {
+  expose ZI_StockAlert as Stock;
+}

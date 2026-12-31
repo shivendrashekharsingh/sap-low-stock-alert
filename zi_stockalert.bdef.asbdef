@@ -1,0 +1,25 @@
+managed implementation in class ZBP_STOCK unique;
+strict ( 2 );
+
+define behavior for ZI_StockAlert alias Stock
+persistent table zstock_hdr
+lock master
+etag master ChangedAt
+{
+  create;
+  update;
+  delete;
+  field ( numbering : managed, readonly ) StockId;
+  field ( readonly ) Status, ChangedAt;
+  determination setInitial on modify { create; }
+  validation validateData on save { create; update; }
+  action evaluate result [1] $self;
+  mapping for zstock_hdr {
+    StockId = id;
+    Material = material;
+    OnHand = on_hand;
+    ReorderPoint = reorder_point;
+    Status = status;
+    ChangedAt = changed_at;
+  }
+}
